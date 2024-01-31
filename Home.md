@@ -1,0 +1,1 @@
+Welcome to the yesmaybeno wiki! This site is meant to play games. But this isn't just a usual game site like EzClasswork (not sponsored), but its meant for school! Meaning, the site will be unblocked! The site is not done yet, meaning it will most likely be blocked right now, but when it is unblocked I will put the link in this message.
